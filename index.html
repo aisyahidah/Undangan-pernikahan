@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wedding of Syahid & Aisyah</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+<!-- ================= OPENING ================= -->
+<div class="opening">
+  <img src="assets/opening.jpg" alt="Opening">
+</div>
+
+<!-- ================= OVERLAY GIF + BUTTON ================= -->
+<div class="overlay" id="overlay">
+  <img src="assets/amplop.gif" alt="Amplop">
+  <div class="button" id="btn">
+    <a href="javascript:void(0)" onclick="openInvitation()">BUKA UNDANGAN</a>
+  </div>
+</div>
+
+<!-- ================= INFO ================= -->
+<div id="info">
+  <img src="assets/ornament.png" class="overlay-img" alt="Ornament">
+  <div class="save">SAVE THE DATE</div>
+  <div class="line"></div>
+  <div class="day">Ahad</div>
+  <div class="date">01.02.26</div>
+  <div class="countdown" id="countdown">00 : 00 : 00 : 00</div>
+</div>
+
+<!-- ================= BG 2 ================= -->
+<div class="section bg-2">
+  <div class="bg2-text">
+    <h2>Kami mohon doa & restunya</h2>
+    <p>atas pernikahan kami</p>
+  </div>
+ <div class="bg2-link-text">
+    <a href="https://www.instagram.com/sqsyahid?igsh=MWZtdTJmNDV6bHJzdg==" target="_blank" class="reveal-text">@sqsyahid</a>
+  </div>
+   <div class="bg2-link-text2">
+    <a href="https://www.instagram.com/aisyawn_?igsh=MWdodWsxNnYwanFsNg==" target="_blank" class="reveal-text">@aisyawn_</a>
+  </div>
+  <img src="assets/org.png" class="bg2-overlay" alt="Overlay Org">
+</div>
+<!-- BG3 -->
+<div class="section bg-3">
+  <!-- Optional: overlay di bg3 -->
+   <div class="bg3-link-text">
+    <a href="https://maps.app.goo.gl/7DhmQy983UBGXg9n7" target="_blank" class="reveal-text">click for maps</a>
+  </div>
+   <div class="bg3-link-text2">
+    <a href="https://maps.app.goo.gl/AeJTkojvnb4T7aBE6" target="_blank" class="reveal-text">click for maps</a>
+  </div>
+  <img src="assets/acara.png" class="bg3-overlay" alt="Overlay Acara">
+</div>
+<!-- BG4 -->
+<div class="section bg-4">
+    <div class="bg4-text">
+    <h2>Doa restu Anda adalah hadiah terindah bagi kami.</h2>
+    <p>Namun bila berkenan, kami juga membuka tanda kasih secara digital.</p>
+  </div>
+  <img src="assets/kado.png" alt="Tampilkan QRIS" class="qris-btn-img">
+  <div class="qris-content">
+    <img src="assets/qris.jpg" alt="QRIS" class="qris-img">
+    <p>Nama Rekening: Aisyah Putri Shahida</p>
+    <p>No. Rekening: 1234-5678-9012</p>
+  </div>
+   <h2 class="rsvp-title">Reservasi Kehadiran</h2>
+
+  <form 
+    class="rsvp-form"
+    action="https://docs.google.com/forms/d/e/1FAIpQLSff_K7Dt1m-enyabdE5KMUZ5-6gnGPUMGCN4fz-9x3ZFvfqTg/formResponse"
+    method="POST"
+    target="hidden_iframe"
+    onsubmit="submitted=true;"
+  >
+
+    <!-- NAMA -->
+    <input 
+      type="text" 
+      name="entry.1215704813"
+      placeholder="Nama"
+      required
+    >
+
+    <!-- PILIHAN HADIR -->
+    <select name="entry.1650893842" required>
+      <option value="">Kehadiran</option>
+      <option value="hadir">hadir</option>
+      <option value="tidak hadir">tidak hadir</option>
+    </select>
+
+    <button type="submit">Kirim</button>
+  </form>
+
+  <!-- iframe supaya ga pindah halaman -->
+<iframe 
+  name="hidden_iframe" 
+  style="display:none;"
+  onload="if(submitted){ document.querySelector('.rsvp-note').style.display='block'; }"
+></iframe>
+
+  <p class="rsvp-note">Terima kasih atas konfirmasinya </p>
+  
+<h2 class="ucapan-title">Ucapan & Doa</h2>
+
+<form
+  class="ucapan-form"
+  action="https://docs.google.com/forms/d/e/1FAIpQLSc2Z7G-LrGouyxRJ-wfAVUfJXnb7HZaeRzicuS-Z-xBugz7Pw/formResponse"
+  method="POST"
+  target="hidden_iframe"
+>
+
+  <input
+    type="text"
+    name="entry.1860408553"
+    placeholder="Nama"
+    required
+  >
+
+  <textarea
+    name="entry.831326526"
+    placeholder="Tulis ucapanmu di sini..."
+    required
+  ></textarea>
+
+  <button type="submit">Kirim Ucapan</button>
+</form>
+
+<iframe name="hidden_iframe" style="display:none;"></iframe>
+ <div class="line-ucapan"></div>
+</div>
+ 
+<!-- BG5 -->
+<div class="section bg-5">
+  <div class="ucapan-wrapper">
+    <div class="ucapan-list" id="ucapanList">
+      <p>Memuat ucapan...</p>
+    </div>
+        </div>
+    <div class="line-live"></div>
+    <div class="line-live2"></div>
+  <div class="overlay-bg5" id="overlayBg5">
+    <img src="assets/amplop.gif" alt="Amplop">
+      <div class="bg5-text">
+    <h2>Atas kehadiran Bapak/Ibu/Saudara/i & Do'a restunya, </h2>
+    <p>kami ucapkan terimakasih</p>
+  </div>
+</div>
+ <audio id="bgMusic" src="assets/lagu.mp3" preload="auto" loop></audio>
+<!-- ================= SCRIPT ================= -->
+<script>
+  // ========== TAMPILKAN GIF SAAT SCROLL SAMPAI UJUNG OPENING ==========
+let openingShown = false;
+const overlay = document.getElementById("overlay");
+const btn = document.getElementById("btn");
+const opening = document.querySelector('.opening');
+
+function openingScrollHandler(){
+  if(!openingShown){
+    const scrollBottom = window.scrollY + window.innerHeight;
+    const openingBottom = opening.offsetTop + opening.offsetHeight;
+    if(scrollBottom >= openingBottom-5){
+      openingShown = true;
+      // tampilkan overlay
+      overlay.style.display="flex";
+      const gif = overlay.querySelector('img');
+      setTimeout(()=>{ gif.style.opacity="1"; gif.style.transform="translateY(0)"; },50);
+      // tombol fade
+      setTimeout(()=>{ btn.style.opacity="1"; },1000);
+    }
+  }
+}
+window.addEventListener('scroll', openingScrollHandler);
+let invitationOpened = false;
+// ================= KLIK BUKA UNDANGAN =================
+function openInvitation(){
+  invitationOpened = true;
+  openingShown = true; 
+  window.removeEventListener('scroll', openingScrollHandler);
+const bgMusic = document.getElementById('bgMusic');
+  bgMusic.volume = 0.5; // optional, set volume
+  bgMusic.play();
+  // ------------------
+  overlay.style.display="none";
+  btn.style.opacity="0";
+
+  // tampilkan info dan bg2
+  const info = document.getElementById("info");
+  const bg2 = document.querySelector('.bg-2');
+  const bg3 = document.querySelector(".bg-3");
+  const bg4 = document.querySelector(".bg-4");
+  const bg5 = document.querySelector(".bg-5");
+
+  info.style.display="flex";
+  bg2.style.display="flex";
+  bg3.style.display ="flex";
+  bg4.style.display ="flex";
+bg5.style.display ="flex";
+
+  // animasi muncul isi info
+  info.querySelector('.overlay-img').classList.add('active');
+  info.querySelector('.save').classList.add('active');
+  info.querySelector('.day').classList.add('active');
+  info.querySelector('.date').classList.add('active');
+  info.querySelector('.countdown').classList.add('active');
+  bg3.querySelector('.bg3-overlay').classList.add('active');
+  bg4.querySelector('.bg4-text').classList.add('active');
+  // scroll otomatis ke info
+  info.scrollIntoView({behavior:'smooth'});
+}
+
+// ================= COUNTDOWN =================
+const targetDate = new Date("February 1, 2026 00:00:00").getTime();
+const cd = document.getElementById("countdown");
+
+setInterval(()=>{
+  const now = new Date().getTime();
+  const diff = targetDate - now;
+  const d = Math.floor(diff / (1000*60*60*24));
+  const h = Math.floor((diff/(1000*60*60))%24);
+  const m = Math.floor((diff/(1000*60))%60);
+  const s = Math.floor((diff/1000)%60);
+  cd.innerHTML = `${String(d).padStart(2,'0')} : ${String(h).padStart(2,'0')} : ${String(m).padStart(2,'0')} : ${String(s).padStart(2,'0')}`;
+},1000);
+
+// ================= BG2 FADE IN SAAT SCROLL ==========
+const bg2Section = document.querySelector('.bg-2');
+const bg2Text = bg2Section.querySelector('.bg2-text');
+const bg2Overlay = bg2Section.querySelector('.bg2-overlay');
+
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      bg2Text.classList.add('active');
+      bg2Overlay.classList.add('active');
+    }
+  });
+},{threshold:0.4});
+
+observer.observe(bg2Section);
+// Seleksi tombol dan konten QRIS di bg-4
+const qrisBtnImg = document.querySelector('.bg-4 .qris-btn-img');
+const qrisContent = document.querySelector('.bg-4 .qris-content');
+
+qrisBtnImg.addEventListener('click', () => {
+  if(qrisContent.style.display === "none" || qrisContent.style.display === "") {
+    qrisContent.style.display = "block";
+  } else {
+    qrisContent.style.display = "none";
+  }
+});
+const sheetURL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTpKOOu0MeX1W6Nkvj84pE7EdgZ5SztpQNWXrycKeCK_UM7Eqz13DNsJ-YojyzW6iQLAySKkw3rO2XQ/pub?output=csv";
+
+const ucapanList = document.getElementById("ucapanList");
+
+/* Parser CSV aman (anti koma & emoji) */
+function parseCSVRow(row) {
+  const result = [];
+  let current = "";
+  let inQuotes = false;
+
+  for (let i = 0; i < row.length; i++) {
+    const char = row[i];
+
+    if (char === '"' && row[i + 1] === '"') {
+      current += '"';
+      i++;
+    } 
+    else if (char === '"') {
+      inQuotes = !inQuotes;
+    } 
+    else if (char === "," && !inQuotes) {
+      result.push(current);
+      current = "";
+    } 
+    else {
+      current += char;
+    }
+  }
+
+  result.push(current);
+  return result;
+}
+
+/* Ambil & tampilkan ucapan */
+fetch(sheetURL)
+  .then(response => response.text())
+  .then(csv => {
+    const rows = csv.split("\n").slice(1).reverse();
+    let html = "";
+
+    rows.forEach(row => {
+      if (!row.trim()) return;
+
+      const cols = parseCSVRow(row);
+      if (cols.length < 3) return;
+
+      const nama = cols[1].replace(/"/g, "").trim();
+      const ucapan = cols[2].replace(/"/g, "").trim();
+
+      if (nama && ucapan) {
+        html += `
+          <div class="ucapan-item">
+            <strong>${nama}</strong>
+            <p>${ucapan}</p>
+          </div>
+        `;
+      }
+    });
+
+    ucapanList.innerHTML = html || "<p>Belum ada ucapan</p>";
+  })
+  .catch(err => {
+    ucapanList.innerHTML = "<p>Gagal memuat ucapan</p>";
+    console.error(err);
+  });
+let bg5Shown = false;
+const overlayBg5 = document.getElementById("overlayBg5");
+const bg5Section = document.querySelector('.bg-5');
+const bg5Text = overlayBg5.querySelector('.bg5-text');
+
+
+window.addEventListener('scroll', ()=>{
+  if(!invitationOpened) return; // ⛔ BELUM BOLEH
+
+  if(!bg5Shown){
+    const scrollBottom = window.scrollY + window.innerHeight;
+    const bg5Bottom = bg5Section.offsetTop + bg5Section.offsetHeight;
+
+    if(scrollBottom >= bg5Bottom - 50){
+      bg5Shown = true;
+      overlayBg5.style.display = "flex";
+
+      const gif = overlayBg5.querySelector('img');
+      setTimeout(()=>{
+        gif.style.opacity = "1";
+        gif.style.transform = "translateY(0)";
+        gif.classList.add('active');
+      },50);
+setTimeout(()=>{ bg5Text.classList.add('active'); }, 1000);
+    }
+  }
+});
+let submitted = false;
+</script>
+</body>
+</html> 
